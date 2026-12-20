@@ -14,7 +14,7 @@ window.THURSDAY = {
   joinUrl: "https://meet.google.com/bhz-qdbz-fwb",       // ← paste the recurring meeting link here (Google Meet). Empty = "posted by 14:45 Pacific".
   host: "Ken",
   hourPacific: 15,
-  skip: ["2026-11-26"]                                   // dates with no call, e.g. "2026-12-24"
+  skip: ["2026-11-26", "2026-12-24", "2026-12-31"]                                 // dates with no call, e.g. "2026-12-24"
 };
 
 (function () {
