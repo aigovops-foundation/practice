@@ -5,6 +5,8 @@ All notable changes. Semantic versioning; the release train is `fall-2026`.
 ## Unreleased
 
 ### Changed
+- 25 Dec 2026: `docs/THURSDAY.md`'s first heading is "Next meeting", not "Next Thursday". The date under it is
+  the next Luma event, and the next one is a Wednesday (13 January 2027).
 - 25 Nov 2026: `assets/thursday.js` takes a `skip` list of Pacific dates with no call; the computed date
   steps past them and a Luma event on a skipped day is ignored. Set to `["2026-11-26"]` (US Thanksgiving). #47
 - 16 Nov 2026: Level 200's agent case is now **VH-049 DPD** (the parcel chatbot talked into swearing at a

@@ -42,6 +42,11 @@ check("events.html" not in href, f"fallback is not the non-existent events.html 
 check(href.rstrip("/") == "https://luma.com/aigovops", f"fallback points at the Luma calendar ({href})")
 check("luma.com/aigovops" in MD.split('data-thursday="time"')[1].split("</span>")[0], "the time fallback names the same calendar")
 
+# Café Walk run 17: the date is the next Luma event, which need not be a Thursday. The heading said
+# "Next Thursday" above "Wednesday, 13 January 2027".
+head = re.findall(r"^## (.+)$", MD.split('data-thursday="date"')[0], re.M)[-1]
+check(not re.search(r"(Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day", head), f"the heading over the computed date names no weekday ({head})")
+
 # Runs thursday.js with a frozen clock and an optional stubbed Luma answer; prints next.iso.
 HARNESS = r"""
 const vm = require("vm");

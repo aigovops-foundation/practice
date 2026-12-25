@@ -1,6 +1,6 @@
 # Thursday — the run-of-show and the mark ritual
 
-## Next Thursday
+## Next meeting
 
 <p class="thursday-next"><strong><span data-thursday="date">the next Thursday</span> · <span data-thursday="time">time on luma.com/aigovops</span></strong> · <span data-thursday="host">Ken</span> hosts.</p>
 
